@@ -1,0 +1,19 @@
+# Virtual environment — don't upload, it's huge
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite database — don't upload (server will create its own)
+db.sqlite3
+
+# Environment secrets
+.env
+
+# VS Code settings
+.vscode/
+
+# Static files collected
+staticfiles/
